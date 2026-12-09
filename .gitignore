@@ -1,0 +1,15 @@
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment folders
+venv/
+.env/
+
+# Ignore secret credentials
+.env
+password.txt
+
+# Ignore temporary files
+*.tmp
